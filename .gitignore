@@ -5,8 +5,8 @@ build/
 dist/
 wheels/
 *.egg-info
-uv.lock
-mlp_model.keras
 
 # Virtual environments
 .venv
+uv.lock
+mlp_model.keras
