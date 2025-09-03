@@ -5,6 +5,8 @@ build/
 dist/
 wheels/
 *.egg-info
+uv.lock
+gitmlp_model.keras
 
 # Virtual environments
 .venv
